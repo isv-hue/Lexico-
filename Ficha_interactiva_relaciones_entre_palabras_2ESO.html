@@ -1,0 +1,382 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Relaciones entre palabras · 2.º ESO</title>
+<style>
+:root{font-family:system-ui,sans-serif;color:#382a31;background:#fff8ed;line-height:1.55}
+*{box-sizing:border-box}
+body{margin:0} main{max-width:980px;margin:auto;padding:28px 18px 52px}
+header{background:linear-gradient(115deg,#ffd3c4,#fff0b6);color:#482a29;border-radius:24px;padding:clamp(24px,5vw,48px);border-bottom:6px solid #ed986c}
+header p{margin:.2em 0;color:#5f342d} h1{font-size:clamp(2rem,6vw,3.6rem);line-height:1.06;margin:.22em 0 .4em;letter-spacing:-.04em}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:12px;margin:18px 0 28px}
+article,section{background:white;border:1px solid #ecddd0;border-radius:16px;padding:20px}
+article{background:#fff1e9;border-top:5px solid #cc6556}article:nth-child(2){background:#e8f8ee;border-top-color:#459773}article:nth-child(3){background:#fff5ce;border-top-color:#c48625}
+article h2{font-size:1.1rem;margin:0} article p{margin:.45em 0} .example{font-weight:650}
+section{margin:16px 0;padding:clamp(16px,4vw,28px)}section h2{margin:0;font-size:1.35rem}
+fieldset{margin:16px 0;padding:12px 14px;border:1px solid #ecddd0;border-radius:12px;min-width:0}
+legend{padding:0 4px;font-weight:650;max-width:100%}label{display:inline-flex;align-items:center;gap:7px;margin:4px 12px 4px 0;padding:4px 0}
+select,button{font:inherit;border-radius:8px;padding:8px 12px} select{max-width:100%;background:white;color:inherit;border:1px solid #a58677}
+button{background:#a13e38;color:#fff;border:1px solid transparent;cursor:pointer;font-weight:650}
+button[type=reset]{background:white;color:#a13e38;border-color:#a13e38}
+:focus-visible{outline:3px solid #983a32;outline-offset:3px}
+.feedback{margin:8px 0 0;font-weight:550}.feedback:empty,.summary:empty{display:none}
+.ok{color:#116342}.retry{color:#8c3526}
+.summary{margin-top:14px;font-weight:700}blockquote{margin:14px 0;background:#fff0df;border-left:4px solid #cc6556;padding:12px 18px}
+
+section{box-shadow:0 4px 14px #6637140a}
+section h2{color:#773b34}
+fieldset{background:#fffcf7}
+section:nth-of-type(2) fieldset{background:#f4fbf6}
+section:nth-of-type(3) fieldset{background:#fffae9}
+button:hover{filter:brightness(.94)}
+button + button{margin:6px 0}
+ [hidden]{display:none!important}
+</style>
+</head>
+<body>
+<main>
+<header><p>Lengua Castellana y Literatura · 2.º ESO</p><h1>Relaciones entre palabras</h1><p>¿Comparten raíz, pertenecen a la misma categoría o aparecen en un mismo contexto?</p></header>
+<div class="grid">
+<article><h2>Familia léxica</h2><p>Las palabras comparten una raíz y están relacionadas por su significado.</p><p class="example">reloj, relojero, relojería</p></article>
+<article><h2>Campo semántico</h2><p>Las palabras pertenecen a la misma categoría gramatical y nombran elementos de un mismo grupo de significado.</p><p class="example">violín, flauta, tambor → instrumentos musicales</p></article>
+<article><h2>Campo asociativo</h2><p>Las palabras se relacionan con un mismo tema o situación. Pueden pertenecer a distintas categorías gramaticales.</p><p class="example">entrada, actuar, público, teatral → una función de teatro</p></article>
+</div>
+<form id="ficha">
+<section><h2>1. ¿Qué relación tienen?</h2><p>Clasifica cada grupo. Busca primero una raíz común y después fíjate en el significado.</p><div id="grupos">
+<fieldset>
+<legend id="grupos-0">Flor, florero, florista</legend>
+<select aria-labelledby="grupos-0"><option value="">Elige una opción</option><option value="0">Familia léxica</option><option value="1">Campo semántico</option><option value="2">Campo asociativo</option></select>
+<p class="feedback"></p>
+</fieldset>
+<fieldset>
+<legend id="grupos-1">Martillo, destornillador, alicates</legend>
+<select aria-labelledby="grupos-1"><option value="">Elige una opción</option><option value="0">Familia léxica</option><option value="1">Campo semántico</option><option value="2">Campo asociativo</option></select>
+<p class="feedback"></p>
+</fieldset>
+<fieldset>
+<legend id="grupos-2">Maleta, despegar, azafata, puntual</legend>
+<select aria-labelledby="grupos-2"><option value="">Elige una opción</option><option value="0">Familia léxica</option><option value="1">Campo semántico</option><option value="2">Campo asociativo</option></select>
+<p class="feedback"></p>
+</fieldset>
+<fieldset>
+<legend id="grupos-3">Ajedrez, baloncesto, natación, atletismo</legend>
+<select aria-labelledby="grupos-3"><option value="">Elige una opción</option><option value="0">Familia léxica</option><option value="1">Campo semántico</option><option value="2">Campo asociativo</option></select>
+<p class="feedback"></p>
+</fieldset>
+</div></section>
+<section><h2>2. Encuentra la intrusa</h2><p>Elige la palabra que rompe la relación indicada.</p><div id="intrusas">
+<fieldset>
+<legend id="intrusas-0">Familia léxica de «pan»</legend>
+<label><input type="radio" name="intrusas-0" value="0"> panadero</label>
+<label><input type="radio" name="intrusas-0" value="1"> empanada</label>
+<label><input type="radio" name="intrusas-0" value="2"> pantalla</label>
+<label><input type="radio" name="intrusas-0" value="3"> panecillo</label>
+<p class="feedback"></p>
+</fieldset>
+<fieldset>
+<legend id="intrusas-1">Campo semántico de los medios de transporte</legend>
+<label><input type="radio" name="intrusas-1" value="0"> barco</label>
+<label><input type="radio" name="intrusas-1" value="1"> estación</label>
+<label><input type="radio" name="intrusas-1" value="2"> tranvía</label>
+<label><input type="radio" name="intrusas-1" value="3"> bicicleta</label>
+<p class="feedback"></p>
+</fieldset>
+<fieldset>
+<legend id="intrusas-2">Campo asociativo de una consulta médica</legend>
+<label><input type="radio" name="intrusas-2" value="0"> receta</label>
+<label><input type="radio" name="intrusas-2" value="1"> auscultar</label>
+<label><input type="radio" name="intrusas-2" value="2"> brújula</label>
+<label><input type="radio" name="intrusas-2" value="3"> paciente</label>
+<p class="feedback"></p>
+</fieldset>
+</div></section>
+<section><h2>3. Completa cada grupo</h2><p>Marca las <strong>dos palabras</strong> que encajan en cada caso.</p><div id="completa">
+<fieldset>
+<legend id="completa-0">Familia léxica de «zapato»</legend>
+<label><input type="checkbox" name="completa-0" value="0"> zapatilla</label>
+<label><input type="checkbox" name="completa-0" value="1"> zapatería</label>
+<label><input type="checkbox" name="completa-0" value="2"> calcetín</label>
+<label><input type="checkbox" name="completa-0" value="3"> suela</label>
+<p class="feedback"></p>
+</fieldset>
+<fieldset>
+<legend id="completa-1">Campo semántico de las prendas de vestir</legend>
+<label><input type="checkbox" name="completa-1" value="0"> armario</label>
+<label><input type="checkbox" name="completa-1" value="1"> falda</label>
+<label><input type="checkbox" name="completa-1" value="2"> vestirse</label>
+<label><input type="checkbox" name="completa-1" value="3"> camiseta</label>
+<p class="feedback"></p>
+</fieldset>
+<fieldset>
+<legend id="completa-2">Campo asociativo de un concierto</legend>
+<label><input type="checkbox" name="completa-2" value="0"> aplaudir</label>
+<label><input type="checkbox" name="completa-2" value="1"> escenario</label>
+<label><input type="checkbox" name="completa-2" value="2"> zambullirse</label>
+<label><input type="checkbox" name="completa-2" value="3"> socorrista</label>
+<p class="feedback"></p>
+</fieldset>
+</div></section>
+<section><h2>4. Tres relaciones en un texto</h2><blockquote>Al llegar a la <strong>panadería</strong>, el <strong>panadero</strong> sacó el <strong>pan</strong> del horno. En el escaparate había <strong>magdalenas</strong>, <strong>cruasanes</strong> y <strong>ensaimadas</strong>. Antes de <strong>pagar</strong>, Lara preguntó cuánto costaba la barra recién <strong>horneada</strong>.</blockquote><p>Elige el grupo que corresponde a cada relación.</p><div id="lectura">
+<fieldset>
+<legend id="lectura-0">¿Qué grupo forma una familia léxica?</legend>
+<select aria-labelledby="lectura-0"><option value="">Elige una opción</option><option value="0">Pan, horno, pagar</option><option value="1">Pan, panadería, panadero</option><option value="2">Magdalenas, cruasanes, ensaimadas</option></select>
+<p class="feedback"></p>
+</fieldset>
+<fieldset>
+<legend id="lectura-1">¿Qué grupo forma un campo semántico de piezas de bollería?</legend>
+<select aria-labelledby="lectura-1"><option value="">Elige una opción</option><option value="0">Magdalenas, cruasanes, ensaimadas</option><option value="1">Panadería, panadero, pan</option><option value="2">Escaparate, pagar, horneada</option></select>
+<p class="feedback"></p>
+</fieldset>
+<fieldset>
+<legend id="lectura-2">¿Qué grupo reúne un lugar, una acción y una característica asociados a la compra de pan?</legend>
+<select aria-labelledby="lectura-2"><option value="">Elige una opción</option><option value="0">Barra, pan, panadero</option><option value="1">Pan, panadería, panadero</option><option value="2">Panadería, pagar, horneada</option></select>
+<p class="feedback"></p>
+</fieldset>
+</div></section>
+<section><h2>5. Distingue relaciones que se parecen</h2><p>Lee las dos opciones completas. Fíjate en la relación entre las palabras y en la razón que se propone.</p><fieldset><legend>¿Por qué «mar, marea, marítimo» forman una familia léxica?</legend><label><input name="extra-14" type="radio" value="0"> Porque pertenecen a la misma categoría gramatical.</label><label><input name="extra-14" type="radio" value="1"> Porque comparten la raíz mar- y están emparentadas por su significado.</label><label><input name="extra-14" type="radio" value="2"> Porque nombran tres tipos de accidentes geográficos.</label><p class="feedback"></p></fieldset>
+<fieldset><legend>¿Qué grupo forma un campo semántico de accidentes del relieve?</legend><label><input name="extra-15" type="radio" value="0"> Barranco, ladera, cima</label><label><input name="extra-15" type="radio" value="1"> Monte, montaña, montañoso</label><label><input name="extra-15" type="radio" value="2"> Sendero, subir, cansado</label><p class="feedback"></p></fieldset>
+<fieldset><legend>¿Qué grupo representa mejor el campo asociativo de una excursión por un barranco?</legend><label><input name="extra-16" type="radio" value="0"> Barranco, acantilado, ladera</label><label><input name="extra-16" type="radio" value="1"> Ruta, caminar, mochila, agotador</label><label><input name="extra-16" type="radio" value="2"> Monte, montaña, montañoso</label><p class="feedback"></p></fieldset>
+<fieldset><legend>¿Qué demuestra el grupo «envase, etiqueta, precio, cliente»?</legend><label><input name="extra-17" type="radio" value="0"> Que todos los sustantivos de un tema forman una familia léxica.</label><label><input name="extra-17" type="radio" value="1"> Que un campo asociativo puede estar formado solo por sustantivos.</label><label><input name="extra-17" type="radio" value="2"> Que todos son tipos de envases.</label><p class="feedback"></p></fieldset>
+</section>
+<section><h2>6. Clasifica palabras en contexto</h2><p>Lee el texto y elige la opción que cumple todas las condiciones.</p><blockquote>Mientras tenía un rato <strong>libre</strong>, Aya se acercó a la librería. En el <strong>escaparate</strong> vio varios <strong>libros</strong>. La <strong>librera</strong> le pudo <strong>recomendar</strong> varios <strong>cuentos</strong>, <strong>novelas</strong> y <strong>poemarios</strong>. El título que buscaba estaba <strong>agotado</strong>.</blockquote><p>En las preguntas que tienen casillas, marca dos opciones.</p><fieldset><legend>¿Qué dos palabras del texto comparten la raíz libr- y se relacionan con «libro»?</legend><label><input name="extra-18" type="checkbox" value="0"> libros</label><label><input name="extra-18" type="checkbox" value="1"> librera</label><label><input name="extra-18" type="checkbox" value="2"> novelas</label><label><input name="extra-18" type="checkbox" value="3"> libre</label><p class="feedback"></p></fieldset>
+<fieldset><legend>¿Qué dos opciones, junto con «cuentos», forman un campo semántico de tipos de obras literarias?</legend><label><input name="extra-19" type="checkbox" value="0"> librera</label><label><input name="extra-19" type="checkbox" value="1"> poemarios</label><label><input name="extra-19" type="checkbox" value="2"> escaparate</label><label><input name="extra-19" type="checkbox" value="3"> novelas</label><p class="feedback"></p></fieldset>
+<fieldset><legend>¿Qué grupo combina tres categorías gramaticales y puede asociarse a una librería?</legend><label><input name="extra-20" type="radio" value="0"> Escaparate, recomendar, agotado</label><label><input name="extra-20" type="radio" value="1"> Cuentos, novelas, poemarios</label><label><input name="extra-20" type="radio" value="2"> Libros, librera, librería</label><p class="feedback"></p></fieldset>
+</section>
+<section><h2>7. Repara y justifica</h2><p>Detecta el error y elige la modificación que permite cumplir la consigna.</p><fieldset><legend>Para formar una familia léxica, ¿cómo corregirías «sal, salero, salado, sala»?</legend><label><input name="extra-21" type="radio" value="0"> Cambiaría «sala» por «salina».</label><label><input name="extra-21" type="radio" value="1"> Cambiaría «salado» por «cocina».</label><label><input name="extra-21" type="radio" value="2"> Cambiaría «salero» por «azúcar».</label><p class="feedback"></p></fieldset>
+<fieldset><legend>Para formar un campo semántico de instrumentos de cuerda, ¿cómo corregirías «guitarra, arpa, violín, concierto»?</legend><label><input name="extra-22" type="radio" value="0"> Cambiaría «concierto» por «flauta».</label><label><input name="extra-22" type="radio" value="1"> Cambiaría «concierto» por «violonchelo».</label><label><input name="extra-22" type="radio" value="2"> Cambiaría «violín» por «músico».</label><p class="feedback"></p></fieldset>
+<fieldset><legend>¿Qué par permite ampliar el campo asociativo de un partido de baloncesto con un verbo y un adjetivo?</legend><label><input name="extra-23" type="radio" value="0"> Encestar y decisivo</label><label><input name="extra-23" type="radio" value="1"> Balón y árbitra</label><label><input name="extra-23" type="radio" value="2"> Correr y saltar</label><p class="feedback"></p></fieldset>
+<fieldset><legend>¿Qué cambio convierte «bufanda, abrigo, guantes» en un grupo asociado al frío con distintas categorías gramaticales?</legend><label><input name="extra-24" type="radio" value="0"> Sustituir «guantes» por «gorro».</label><label><input name="extra-24" type="radio" value="1"> Sustituir «bufanda» por «jersey».</label><label><input name="extra-24" type="radio" value="2"> Sustituir «guantes» por «tiritar».</label><p class="feedback"></p></fieldset>
+</section>
+<section><h2>8. Elige el mejor ejemplo</h2><p>Selecciona el grupo que cumple todas las condiciones de cada pregunta.</p><fieldset><legend>¿Qué opción incluye tres palabras de la familia de «casa» y justifica bien cuál es la intrusa?</legend><label><input name="reto-0" type="radio" value="0"> Casa, casita y caserío comparten la raíz cas-. Casco empieza igual, pero tiene otro origen y significado.</label><label><input name="reto-0" type="radio" value="1"> Casa, casita y casco comparten la raíz cas-. Caserío sobra porque tiene más sílabas.</label><label><input name="reto-0" type="radio" value="2"> Casa, vivienda y casita forman una familia. Caserío sobra porque se refiere a un grupo de casas.</label><p class="feedback"></p></fieldset>
+<fieldset><legend>¿Qué grupo forma un campo semántico de tipos de obras que podrías encontrar en una biblioteca?</legend><label><input name="reto-1" type="radio" value="0"> Estantería, carné, catálogo y mostrador</label><label><input name="reto-1" type="radio" value="1"> Biblioteca, bibliotecaria, bibliotecario y bibliotecología</label><label><input name="reto-1" type="radio" value="2"> Novela, cuento, poemario y cómic</label><p class="feedback"></p></fieldset>
+<fieldset><legend>¿Qué grupo se asocia a un taller de bicicletas e incluye dos sustantivos, un verbo y un adjetivo?</legend><label><input name="reto-2" type="radio" value="0"> Rueda, bomba, ajustar y pinchada</label><label><input name="reto-2" type="radio" value="1"> Rueda, bomba, ajustar y desmontar</label><label><input name="reto-2" type="radio" value="2"> Rueda, bomba, cámara y pinchada</label><p class="feedback"></p></fieldset></section>
+<section><h2>Comprueba tus respuestas</h2><p>Pulsa «Corregir ficha» para ver tu puntuación y la explicación de cada respuesta.</p>
+<noscript><p>Para usar la autocorrección, descarga la ficha y ábrela en un navegador con JavaScript activado.</p></noscript>
+<button id="corregir" type="button" hidden>Corregir ficha</button>
+<button type="reset">Empezar de nuevo</button>
+<p id="resultado" class="summary" role="status" tabindex="-1"></p>
+</section>
+</form>
+</main>
+<script>
+const respuestas = [
+  {
+    "solucion": [
+      0
+    ],
+    "explicacion": "Las tres comparten la raíz flor-."
+  },
+  {
+    "solucion": [
+      1
+    ],
+    "explicacion": "Los tres son sustantivos que nombran herramientas."
+  },
+  {
+    "solucion": [
+      2
+    ],
+    "explicacion": "Todas pueden aparecer en el contexto de un viaje en avión. Hay sustantivos, un verbo y un adjetivo."
+  },
+  {
+    "solucion": [
+      1
+    ],
+    "explicacion": "Los cuatro son sustantivos que nombran deportes."
+  },
+  {
+    "solucion": [
+      2
+    ],
+    "explicacion": "«Pantalla» se parece por las letras iniciales, pero su significado no está relacionado con «pan»."
+  },
+  {
+    "solucion": [
+      1
+    ],
+    "explicacion": "Una estación es un lugar vinculado al transporte. Las otras palabras nombran vehículos."
+  },
+  {
+    "solucion": [
+      2
+    ],
+    "explicacion": "«Brújula» se relaciona habitualmente con la orientación. Las demás encajan en una consulta médica."
+  },
+  {
+    "solucion": [
+      0,
+      1
+    ],
+    "explicacion": "«Zapatilla» y «zapatería» comparten la raíz zapat-."
+  },
+  {
+    "solucion": [
+      1,
+      3
+    ],
+    "explicacion": "«Falda» y «camiseta» nombran prendas de vestir."
+  },
+  {
+    "solucion": [
+      0,
+      1
+    ],
+    "explicacion": "El público puede aplaudir y los músicos actúan en un escenario."
+  },
+  {
+    "solucion": [
+      1
+    ],
+    "explicacion": "«Pan», «panadería» y «panadero» comparten la raíz pan-."
+  },
+  {
+    "solucion": [
+      0
+    ],
+    "explicacion": "Las tres palabras son sustantivos y nombran tipos de bollería."
+  },
+  {
+    "solucion": [
+      2
+    ],
+    "explicacion": "«Panadería» indica el lugar, «pagar» es la acción y «horneada» describe la barra."
+  },
+  {
+    "solucion": [
+      1
+    ],
+    "explicacion": "La raíz mar- y el significado común permiten reconocer la familia, aunque haya un adjetivo."
+  },
+  {
+    "solucion": [
+      0
+    ],
+    "explicacion": "Barranco, ladera y cima son sustantivos que nombran formas o partes del relieve."
+  },
+  {
+    "solucion": [
+      1
+    ],
+    "explicacion": "Las palabras remiten a la misma situación y combinan sustantivos, verbo y adjetivo."
+  },
+  {
+    "solucion": [
+      1
+    ],
+    "explicacion": "Son sustantivos vinculados a una compra, pero designan elementos con funciones diferentes."
+  },
+  {
+    "solucion": [
+      0,
+      1
+    ],
+    "explicacion": "Libros y librera comparten libr- y su significado se relaciona con libro. Libre tiene otro origen y significado."
+  },
+  {
+    "solucion": [
+      1,
+      3
+    ],
+    "explicacion": "Cuentos, poemarios y novelas son sustantivos que designan tipos de obras literarias."
+  },
+  {
+    "solucion": [
+      0
+    ],
+    "explicacion": "Escaparate es un sustantivo, recomendar es un verbo y agotado funciona como adjetivo."
+  },
+  {
+    "solucion": [
+      0
+    ],
+    "explicacion": "Salina comparte la raíz sal- y su significado se relaciona con la sal. Sala solo coincide en las letras iniciales."
+  },
+  {
+    "solucion": [
+      1
+    ],
+    "explicacion": "El violonchelo es un instrumento de cuerda y cumple la misma condición que guitarra, arpa y violín."
+  },
+  {
+    "solucion": [
+      0
+    ],
+    "explicacion": "Encestar es un verbo y decisivo es un adjetivo que puede describir el partido o una jugada."
+  },
+  {
+    "solucion": [
+      2
+    ],
+    "explicacion": "Bufanda y abrigo son sustantivos. Tiritar es un verbo asociado al frío."
+  },
+  {
+    "solucion": [
+      0
+    ],
+    "explicacion": "Casa, casita y caserío comparten la raíz cas- y el significado relacionado con casa."
+  },
+  {
+    "solucion": [
+      2
+    ],
+    "explicacion": "Los cuatro son sustantivos y nombran tipos de obras."
+  },
+  {
+    "solucion": [
+      0
+    ],
+    "explicacion": "Rueda y bomba son sustantivos, ajustar es un verbo y pinchada es un adjetivo que puede describir una cámara."
+  }
+];
+
+const form = document.querySelector('#ficha');
+const resultado = document.querySelector('#resultado');
+const preguntas = Array.from(form.querySelectorAll('fieldset'), (grupo, indice) => {
+  const feedback = grupo.querySelector('.feedback');
+  grupo.addEventListener('change', () => {
+    feedback.textContent = '';
+    resultado.textContent = '';
+  });
+  return {
+    ...respuestas[indice],
+    controles: Array.from(grupo.querySelectorAll('select, input')),
+    feedback
+  };
+});
+const corregir = document.querySelector('#corregir');
+corregir.hidden = false;
+
+corregir.addEventListener('click', () => {
+  let aciertos = 0;
+  let pendientes = 0;
+  for (const {controles, solucion, explicacion, feedback} of preguntas) {
+    const elegidas = controles
+      .filter(control => control.tagName === 'SELECT' ? control.value !== '' : control.checked)
+      .map(control => Number(control.value));
+    const completa = elegidas.length === solucion.length;
+    const acierto = completa && elegidas.every((valor, i) => valor === solucion[i]);
+    feedback.className = acierto ? 'feedback ok' : 'feedback retry';
+    if (acierto) {
+      aciertos++;
+      feedback.textContent = 'Correcto. ' + explicacion;
+    } else if (!completa) {
+      pendientes++;
+      feedback.textContent = solucion.length === 2 ? 'Marca exactamente dos opciones.' : 'Elige una opción.';
+    } else {
+      feedback.textContent = 'Revisa tu respuesta. ' + explicacion;
+    }
+  }
+  resultado.textContent = aciertos + ' de ' + preguntas.length + ' correctas.' +
+    (pendientes ? ' Preguntas pendientes: ' + pendientes + '.' : '');
+  resultado.focus();
+});
+
+form.addEventListener('reset', () => {
+  for (const {feedback} of preguntas) feedback.textContent = '';
+  resultado.textContent = '';
+});
+</script>
+</body>
+</html>
